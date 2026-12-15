@@ -1,0 +1,13 @@
+{
+  "audit": "completed",
+  "smoke": "completed",
+  "cache": "completed",
+  "baseline": "completed",
+  "triple": "completed",
+  "fidelity": "completed",
+  "classification": "completed",
+  "reports": "completed",
+  "classifier_repeats": "completed",
+  "verification": "completed",
+  "decision": "completed"
+}

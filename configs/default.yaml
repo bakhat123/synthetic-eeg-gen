@@ -1,0 +1,22 @@
+root: /storage/0/hira/eeg/Datasets/nmt_dataset/nmt_scalp_eeg_dataset
+seed: 42
+seconds: {audit: 1800, cache: 3600, baseline: 5400, triple: 7200, fidelity: 2700, classification: 5400}
+windows: 32
+overlap: 0
+clip: 500
+batch: 64
+latent: 128
+embedding: 16
+width: 64
+hidden: 64
+patch: 10
+dim: 128
+heads: 4
+layers: 2
+ff: 256
+lr: 0.0002
+betas: [0.0, 0.9]
+ratio: 0.5
+epochs: 30
+patience: 6
+classifier_repeats: [43, 44]
